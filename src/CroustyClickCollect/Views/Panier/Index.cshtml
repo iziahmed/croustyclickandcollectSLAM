@@ -51,22 +51,24 @@ else
                         <td class="text-end">@ligne.Quantite</td>
                         <td class="text-end">
                             
+
                         <td class="text-end">
                         <form asp-controller="Panier"
-                        asp-action="Retirer"
-                        method="post">
+                              asp-action="Retirer"
+                              method="post">
 
-                         @Html.AntiForgeryToken()
+                              @Html.AntiForgeryToken()
+ 
+                       <input type="hidden"
+                              name="position"
+                             value="@position" />
 
-                         <input type="hidden"
-                         name="position"
-                         value="@position" />
+                     <button type="submit" class="btn btn-danger btn-sm">
+                        Retirer
+                    </button>
+                    </form>
+                    </td>
 
-                        <button type="submit" class="btn btn-danger btn-sm">
-                         Retirer
-                        </button>
-                        </form>
-                        </td>
 
                         </td>
                     </tr>
