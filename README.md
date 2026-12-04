@@ -20,8 +20,9 @@ Projet réalisé en équipe, en méthode Scrum, dans le cadre du **BTS SIO optio
 
 | Prénom Nom | Pseudo GitHub | Scrum Master au sprint |
 |---|---|---|
-| _À compléter_ | _À compléter_ | _À compléter_ |
-
+| _Sébastien Esparza_ | _kito2020_ |_S1_ |
+| _Rayane Youcef_ | _youcefrayane04_ | _S2_ |
+| _Adam Ksoulene_ | _AdamKsoulene_ | _S3_ |
 ---
 
 ## Ce que fait le site aujourd'hui
@@ -68,6 +69,8 @@ Ouvrez **phpMyAdmin** (bouton **Admin** de la ligne MySQL dans XAMPP, ou http://
 1. onglet **Importer** → choisir `sql/01-schema.sql` → **Importer** (crée la base `crousty` et ses tables) ;
 2. onglet **Importer** → `sql/02-donnees.sql` → **Importer** (ajoute les restaurants, la carte, les comptes de test) ;
 3. onglet **Importer** → `sql/03-utilisateur-app.sql` → **Importer** (crée le compte MySQL utilisé par le site).
+
+Si votre base existe déjà et que vous ne souhaitez pas la recréer, importez uniquement `sql/04-coordonnees-restaurants.sql` pour ajouter les coordonnées nécessaires à la carte.
 
 > Le script `01-schema.sql` supprime la base `crousty` si elle existe déjà : phpMyAdmin vous demande de confirmer. C'est normal. Relancer les 3 scripts permet de repartir d'une base propre à tout moment.
 

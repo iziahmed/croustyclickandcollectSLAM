@@ -42,16 +42,15 @@ public class ProduitRepository
         //   Consigne : renvoyer les produits ACTIFS, triés par catégorie puis par libellé.
         //   Indice   : même principe que GetSauces() juste au-dessus. Les noms des
         //              colonnes de la table « produit » sont dans sql/01-schema.sql.
-        return new List<Produit>();
+        using var connexion = _bdd.CreerConnexion();
+        string sql = "Select id, libelle, prix from produit where actif = 1 order by categorie, libelle";
+        return connexion.Query<Produit>(sql).ToList();
     }
 
     public Produit GetParId(int id)
     {
-        // TODO S3-01 (sprint 3) : lire UN produit à partir de son identifiant.
-        //   Consigne : renvoyer le produit dont l'id est reçu, ou null s'il n'existe pas.
-        //   Indice   : regardez RestaurantRepository.GetParId(), qui fait la même chose
-        //              pour un restaurant. Dans le SQL, la valeur s'écrit @id : ne collez
-        //              JAMAIS la valeur dans le texte (risque d'injection SQL, voir README).
-        return null;
+        using var connexion = _bdd.CreerConnexion();
+        const string sql = "SELECT * FROM produit WHERE id = @id";
+        return connexion.QuerySingleOrDefault<Produit>(sql, new { id });
     }
 }
