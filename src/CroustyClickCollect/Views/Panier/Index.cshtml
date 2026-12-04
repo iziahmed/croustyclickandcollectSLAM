@@ -50,6 +50,10 @@ else
                         <td class="text-end">@ligne.PrixUnitaire.ToString("0.00") €</td>
                         <td class="text-end">@ligne.Quantite</td>
                         <td class="text-end">
+                            <form asp-controller="Panier" asp-action="Retirer" method="post" class="d-flex flex-wrap gap-2">
+                                <input type="hidden" name="position" value="@position" />
+                                <button type="submit" class="btn btn-sm btn-outline-dark">Retirer</button>
+                            </form>
                             @* TODO S3-07 (sprint 3) : ajouter un bouton « Retirer » sur chaque ligne (C4).
                                  Consigne : un petit formulaire qui envoie, en POST, la position de
                                             la ligne à l'action Retirer de PanierController.
