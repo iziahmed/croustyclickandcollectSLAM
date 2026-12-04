@@ -236,3 +236,10 @@ Ces bonnes pratiques (bloc 3 du BTS : cybersécurité) sont déjà dans le squel
 | XAMPP : MySQL ne démarre pas (port 3306) | Un autre MySQL tourne déjà sur le poste : prévenez votre enseignant. |
 | « Address already in use » (port 5000) | Le site tourne déjà dans un autre terminal : arrêtez-le avec **Ctrl + C**. |
 | La croix rouge ✘ apparaît sur GitHub | Cliquez dessus, puis sur l'étape en rouge : l'erreur est écrite, avec le fichier et le numéro de ligne. |
+
+## S3-présentation du site 
+
+<img width="1338" height="583" alt="image" src="https://github.com/user-attachments/assets/8f22af6c-110d-4042-aa22-da0cb86c9771" />
+<img width="1272" height="785" alt="image" src="https://github.com/user-attachments/assets/d42370f7-2ae9-4c11-ae99-cabe84cc47b3" />
+<img width="1292" height="812" alt="image" src="https://github.com/user-attachments/assets/e4104f1a-eeeb-408f-b8e9-cb5617f9a1f2" />
+<img width="1307" height="512" alt="image" src="https://github.com/user-attachments/assets/7ca905c9-3531-4dc4-b3fd-fb16263a33bc" />
