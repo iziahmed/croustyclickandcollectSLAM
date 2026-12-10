@@ -9,7 +9,10 @@ Projet réalisé en équipe, en méthode Scrum, dans le cadre du **BTS SIO optio
 ---
 
 ## L'équipe
+---
+Bienvenue sur la Plateforme de commande en ligne pour l'enseigne de Tasty Crousty : le client a la possibilité de pourvoir de sélectionner le restaurant, un panier dynamique en fonction de l'envie du client ensuite avoir la possibilité d'avoir le choix de l'horaire de retrait ainsi d'une interface de suivi des commandes en temps réel.
 
+Projet collaboratif mené en méthode Agile/Scrum dans le cadre du BTS SIO option SLAM.
 <!--
   TODO S1-01 (sprint 1) : présenter votre équipe.
     Consigne : remplacer la ligne « À compléter » par une ligne par membre, et indiquer
@@ -20,7 +23,37 @@ Projet réalisé en équipe, en méthode Scrum, dans le cadre du **BTS SIO optio
 
 | Prénom Nom | Pseudo GitHub | Scrum Master au sprint |
 |---|---|---|
-| _À compléter_ | _À compléter_ | _À compléter_ |
+| _Alidis IDI ISSILAMOU_ | _alidisidi_ | _Alidis S1-01_ |
+| _Content_ | _contentehigiator_ | _content S1-02_ |
+| _Alidis IDI ISSILAMOU_ | _alidisidi_ | _Alidis S1-03_ |
+| _Alidis IDI ISSILAMOU_ | _alidisidi_ | _Alidis S1-04_ |
+| _théo soler_ | _theoslr_ | _theo S1-05_ |
+| _Alidis IDI ISSILAMOU_ | _alidisidi_ | _Alidis S2-01_ |
+
+## Cette image montre le calcul total du panier, le bouton retirer sur chaque ligne, le restaurant choisi par le visiteur et les 10 articles maximum dans le panier 
+---
+<img width="945" height="447" alt="image" src="https://github.com/user-attachments/assets/be991ed9-fe7e-4ad4-be0e-b7d57f738765" />
+---
+
+Cette image qui montre le changement de prix quand on retire un produit avec le montant total 
+
+---
+<img width="945" height="418" alt="image" src="https://github.com/user-attachments/assets/3a09c22a-604a-4582-80c4-766e2827d3e0" />
+---
+
+
+Ce que fait le site aujourd'hui
+
+
+<img width="945" height="240" alt="image" src="https://github.com/user-attachments/assets/83a76c4d-9f4a-4b5d-ade4-5456917f38a6" />
+---
+
+---
+Diagramme de classe 
+---
+---
+<img width="945" height="527" alt="image" src="https://github.com/user-attachments/assets/e3c1f0ce-b016-42d3-83fc-de41bdf61d59" />
+---
 
 ---
 
@@ -39,10 +72,6 @@ Deux façons de travailler. Choisissez **l'une ou l'autre**.
 | Pour qui ? | En séance, au lycée | Chez vous, sans rien installer, depuis n'importe quel ordinateur |
 | À installer | SDK .NET 10, Visual Studio 2026 (ou VS Code + extension *C# Dev Kit*), XAMPP, Git | Rien : un compte GitHub suffit |
 | Base de données | MariaDB de XAMPP | Préparée automatiquement |
-
-Sur les postes du lycée, ces logiciels sont normalement déjà installés. S'il en manque un, prévenez votre enseignant.
-
-Pour vérifier que .NET est bien là, ouvrez un terminal et tapez `dotnet --version` : le résultat doit commencer par `10.`
 
 ---
 
